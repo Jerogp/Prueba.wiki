@@ -6,12 +6,12 @@ En este juego se compite entre los jugadores para determinar quien es mejor acum
 
 1. Se juega con un mazo de 36 cartas, cada una con un poder del 1 al 9 y una paleta de cuatro colores.
 2. Pueden participar de 2 a 4 jugadores.
-Cada jugador recibe una mano de cartas al inicio del juego. La cantidad de cartas que recibe cada jugador depende del número de participantes:
-2 jugadores: 18 cartas cada uno.
-3 jugadores: 12 cartas cada uno.
-4 jugadores: 9 cartas cada uno.
-El juego se desarrolla en rondas, donde cada jugador elige y lanza una carta a la zona de batalla.
-Para ganar la ronda y obtener las cartas jugadas, un jugador debe lanzar una carta del mismo color que la primera carta jugada en la ronda, pero con un poder mayor.
-El jugador que gane la ronda recoge todas las cartas jugadas y las almacena en su bóveda.
-Las cartas almacenadas en la bóveda salen del juego y no pueden usarse en rondas futuras.
-Tras varias rondas, el jugador con más cartas en su bóveda es el ganador final.
+3. Cada jugador recibe una mano de cartas al inicio del juego. La cantidad de cartas que recibe cada jugador depende del número de participantes:
+* 2 jugadores: 18 cartas cada uno.
+* 3 jugadores: 12 cartas cada uno.
+* 4 jugadores: 9 cartas cada uno.
+4. El juego se desarrolla en rondas, donde cada jugador elige y lanza una carta a la zona de batalla.
+5. Para ganar la ronda y obtener las cartas jugadas, un jugador debe lanzar una carta del mismo color que la primera carta jugada en la ronda, pero con un poder mayor.
+6. El jugador que gane la ronda recoge todas las cartas jugadas y las almacena en su bóveda.
+7. Las cartas almacenadas en la bóveda salen del juego y no pueden usarse en rondas futuras.
+8. Tras varias rondas, el jugador con más cartas en su bóveda es el ganador final.
